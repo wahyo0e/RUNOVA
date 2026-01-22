@@ -1,0 +1,7 @@
+{
+  "name": "Runova - Run & Earn",
+  "description": "A high-performance sports application where users track their runs and earn points that can be exchanged for mobile credit or data packages.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
